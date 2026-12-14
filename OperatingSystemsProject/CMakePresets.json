@@ -1,0 +1,1 @@
+{"version":3,"configurePresets":[{"name":"linux-debug","generator":"Unix Makefiles","binaryDir":"${sourceDir}/build/cmake-debug","cacheVariables":{"CMAKE_BUILD_TYPE":"Debug"}}],"buildPresets":[{"name":"linux-debug","configurePreset":"linux-debug"}]}
