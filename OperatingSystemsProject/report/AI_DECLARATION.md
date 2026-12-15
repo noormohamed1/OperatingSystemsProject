@@ -1,8 +1,12 @@
 # AI Use Declaration
 
 Course: Operating Systems
-Student: Nour Mohamed Ahmed
+Student: Nour Mohamed Ahmed 
 Student ID: 224101595
+Student: Nour Esayed.
+Student ID: 224101563
+
+
 Project: Linux System Administration, Automation, and Development Environment
 
 ## Was AI used?
@@ -11,8 +15,8 @@ Yes.
 ## What AI was used for
 Mark each line that applies, and delete the rest:
 
-- [ ] Explaining concepts and commands (Bash, permissions, Git).
-- [ ] Debugging errors I hit while running the scripts on my own machine.
+- [. ] Explaining concepts and commands (Bash, permissions, Git).
+- [ .] Debugging errors I hit while running the scripts on my own machine.
 - [ ] Checking syntax and reviewing the scripts after I wrote them.
 - [ ] Drafting parts of the code and the report, which I then read, ran and edited.
 
