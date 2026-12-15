@@ -1,7 +1,10 @@
 # Operating Systems project report
 
 ## Identity
-Course: Operating Systems. Student: Nour Mohamed Ahmed. Student ID: `224101595`. Submission date: 2026-12-10.
+Course: Operating Systems.
+Student: Nour Mohamed Ahmed. student ID: 224101595
+Student: Nour Elsayed.       Student ID: `224101563`.
+Submission date: 2026-12-10.
 
 ## Implementation
 The six scripts in `scripts/` cover directory/file management, searching and text processing, permissions and user information, system information, backup/restore, and a menu-driven task. They use strict mode, quoted paths, checked results, non-overwriting copies, timestamped archives, and a workspace below `runtime/demo_workspace`. No host users, groups, or system files are changed.
