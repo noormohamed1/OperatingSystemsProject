@@ -4,9 +4,9 @@ A safe, reproducible Ubuntu/Linux project covering Bash administration, automati
 
 ## Project details
 - Course: Operating Systems
-- Team member: Nour Mohamed Ahmed
-- Student ID: `224101595`
-- Additional members: None
+- Team member:         - Student ID: 
+-  Nour Mohamed Ahmed  - `224101595`
+- Nour Elsayed         -224101563
 - Submission date: 2026-12-10
 
 Replace only the marked identity fields before submission. Never store passwords, tokens, or private keys in this repository.
